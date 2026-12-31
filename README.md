@@ -7,7 +7,7 @@
 - C/C++
 #### My current interests :
 - Edge AI 🤖
-- IoT/Microcontrollers 🌐
+- IoT/Embeded System 🌐
 - Cyber Security 🛡️
 ### Please dont be too **harsh** on me. I'm a newbie😥!
 <!--*
